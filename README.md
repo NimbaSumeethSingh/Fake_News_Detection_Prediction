@@ -73,4 +73,3 @@ Fake-News-Prediction/
 ├── Fake_News_Prediction.ipynb
 ├── train.csv
 ├── README.md
-└── requirements.txt
