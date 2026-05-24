@@ -71,5 +71,5 @@ The model predicts whether a given news article is:
 Fake-News-Prediction/
 │
 ├── Fake_News_Prediction.ipynb
-├── train.csv
+├── dataset.csv
 ├── README.md
