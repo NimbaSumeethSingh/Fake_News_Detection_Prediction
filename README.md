@@ -12,7 +12,7 @@ This project is a Machine Learning-based Fake News Prediction System developed u
 - **Programming Language:** Python  
 - **Tools & Libraries:** Pandas, NumPy, NLTK, Scikit-learn  
 - **Algorithm Used:** Logistic Regression  
-- **Dataset:** Fake & Real News Dataset (`train.csv`)  
+- **Dataset:** Fake & Real News Dataset (`dataset.csv`)  
 
 ---
 
